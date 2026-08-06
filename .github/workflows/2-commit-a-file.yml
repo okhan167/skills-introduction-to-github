@@ -22,6 +22,8 @@ jobs:
   find_exercise:
     name: Find Exercise Issue
     uses: skills/exercise-toolkit/.github/workflows/find-exercise-issue.yml@skills-on-shr
+    with:
+      issue-title-text: "Exercise: Introduction to GitHub"
 
   post_next_step_content:
     name: Post next step content
